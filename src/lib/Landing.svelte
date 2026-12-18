@@ -34,7 +34,7 @@
       <div class="instansi">
         <img
           class="logo-unida"
-          src="/logo-unida.png"
+                    src={`${import.meta.env.BASE_URL}logo-unida.png`}
           alt="Logo UNIDA Gontor"
           onerror={(e) => (e.currentTarget.style.display = 'none')}
         />
