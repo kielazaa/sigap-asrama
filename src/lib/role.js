@@ -1,5 +1,5 @@
 // Email yang jadi Petugas (cuma 1)
-const EMAIL_PETUGAS = 'zeedakielahmad@gmail.com'
+export const EMAIL_PETUGAS = 'zeedakielahmad@gmail.com'
 
 // Email gmail biasa buat ngetes (nanti dihapus kalau udah dipakai beneran)
 const EMAIL_UJI_PENGHUNI = []
