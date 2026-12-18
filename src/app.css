@@ -1,0 +1,108 @@
+:root {
+  --biru: #1e5fd0;
+  --hijau: #0b7d69;
+  --gradasi: linear-gradient(135deg, #1e5fd0, #0b7d69);
+  --teks: #0f2a3d;
+  --teks-redup: #566b7a;
+  --garis: #e3eaf0;
+  --latar: #f5f8fb;
+  --putih: #ffffff;
+  --input: #f7fafc;
+
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  color: var(--teks);
+  background: var(--latar);
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+input,
+select {
+  padding: 10px 12px;
+  border: 1px solid var(--garis);
+  border-radius: 10px;
+  background: var(--input);
+  color: var(--teks);
+  min-height: 42px;
+}
+
+/* Tombol bawaan (nanti dipercantik per bagian) */
+button {
+  border: 1px solid var(--garis);
+  border-radius: 10px;
+  background: var(--putih);
+  color: var(--teks);
+  padding: 8px 14px;
+  font-weight: 600;
+}
+
+/* Tombol yang bisa dipakai ulang */
+.tombol {
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 22px;
+  font-weight: 700;
+  min-height: 44px;
+}
+
+.tombol-utama {
+  background: var(--gradasi);
+  color: #fff;
+}
+
+.tombol-polos {
+  background: var(--putih);
+  color: var(--teks);
+  border: 1px solid var(--garis);
+}
+
+/* Label status */
+.chip {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.chip-menunggu { background: #fff4d6; color: #8a5a00; }
+.chip-diproses { background: #e3eeff; color: #1b4fa8; }
+.chip-selesai { background: #ddf5ee; color: #0a6b58; }
+.chip-ditunda { background: #edf0f3; color: #4a5a66; }
+.chip-kadaluarsa { background: #fde8e8; color: #9b1c1c; }
+
+/* Kartu dan pembungkus tabel */
+.kartu {
+  background: var(--putih);
+  border: 1px solid var(--garis);
+  border-radius: 18px;
+  padding: 24px;
+}
+
+.gulir {
+  overflow-x: auto;
+}
